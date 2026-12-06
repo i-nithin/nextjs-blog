@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "key": "i",
+      "display_name": "i",
+      "website_url": "https://i",
+      "root_path": ""
+    }
+  ]
+}

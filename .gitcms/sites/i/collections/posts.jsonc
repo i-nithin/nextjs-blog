@@ -1,0 +1,68 @@
+{
+  "label": "Posts",
+  "git_path": "/_posts/",
+  "file_extension": ".md",
+  "filename_pattern": "",
+  "collection_type": "flat",
+  "frontmatter_schema": [
+    {
+      "name": "title",
+      "type": "title",
+      "label": "Title",
+      "required": true
+    },
+    {
+      "name": "excerpt",
+      "type": "richtext",
+      "label": "Excerpt",
+      "required": true
+    },
+    {
+      "name": "coverImage",
+      "type": "image",
+      "label": "Cover Image",
+      "required": true
+    },
+    {
+      "name": "date",
+      "type": "datetime",
+      "label": "Date",
+      "required": true,
+      "withTime": true
+    },
+    {
+      "name": "author",
+      "type": "object",
+      "label": "Author",
+      "required": true,
+      "fields": [
+        {
+          "name": "name",
+          "type": "title",
+          "label": "Name",
+          "required": false
+        },
+        {
+          "name": "picture",
+          "type": "image",
+          "label": "Picture",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "ogImage",
+      "type": "object",
+      "label": "Og Image",
+      "required": true,
+      "fields": [
+        {
+          "name": "url",
+          "type": "image",
+          "label": "Url",
+          "required": false
+        }
+      ]
+    }
+  ]
+}
